@@ -1,0 +1,14 @@
+{
+  "name": "n8n-on-render",
+  "version": "1.0.0",
+  "description": "Self-hosted n8n on Render",
+  "scripts": {
+    "start": "n8n start --tunnel"
+  },
+  "dependencies": {
+    "n8n": "^1.70.0"
+  },
+  "engines": {
+    "node": "20"
+  }
+}
